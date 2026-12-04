@@ -1,0 +1,41 @@
+{
+    "project": "Texas Adult ICU Bed Utilization Forecasting",
+    "state": "TX",
+    "target": "target_icu_utilization_7d_ahead",
+    "forecast_horizon_days": 7,
+    "selected_model": "Ridge",
+    "selection_metric": "Lowest tuned TimeSeriesSplit CV MAE",
+    "cv_mae": 0.014231571716792114,
+    "best_parameters": {
+        "model__fit_intercept": true,
+        "model__alpha": 10
+    },
+    "test_metrics": {
+        "MAE": 0.01236815603145838,
+        "RMSE": 0.016266537984453145,
+        "R2": 0.3452924308096694
+    },
+    "persistence_test_metrics": {
+        "MAE": 0.013723185013978104,
+        "RMSE": 0.01829725472996541,
+        "R2": 0.17162121661786267
+    },
+    "feature_names": [
+        "critical_staffing_shortage_today_yes",
+        "previous_day_admission_adult_covid_confirmed",
+        "staffed_icu_adult_patients_confirmed_covid",
+        "total_staffed_adult_icu_beds",
+        "inpatient_beds_used_covid",
+        "inpatient_beds_used",
+        "inpatient_beds",
+        "month",
+        "day_of_week",
+        "day_of_year",
+        "is_weekend",
+        "adult_covid_icu_patients_per_staffed_bed",
+        "overall_inpatient_bed_occupancy_ratio",
+        "icu_utilization_lag_1d",
+        "icu_utilization_lag_7d",
+        "icu_utilization_lag_14d"
+    ]
+}

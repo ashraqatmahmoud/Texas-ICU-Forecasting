@@ -1,0 +1,40 @@
+{
+    "input_features": [
+        "critical_staffing_shortage_today_yes",
+        "previous_day_admission_adult_covid_confirmed",
+        "staffed_icu_adult_patients_confirmed_covid",
+        "total_staffed_adult_icu_beds",
+        "inpatient_beds_used_covid",
+        "inpatient_beds_used",
+        "inpatient_beds",
+        "month",
+        "day_of_week",
+        "day_of_year",
+        "is_weekend",
+        "adult_covid_icu_patients_per_staffed_bed",
+        "overall_inpatient_bed_occupancy_ratio",
+        "icu_utilization_lag_1d",
+        "icu_utilization_lag_7d",
+        "icu_utilization_lag_14d"
+    ],
+    "numeric_features": [
+        "critical_staffing_shortage_today_yes",
+        "previous_day_admission_adult_covid_confirmed",
+        "staffed_icu_adult_patients_confirmed_covid",
+        "total_staffed_adult_icu_beds",
+        "inpatient_beds_used_covid",
+        "inpatient_beds_used",
+        "inpatient_beds",
+        "month",
+        "day_of_week",
+        "day_of_year",
+        "is_weekend",
+        "adult_covid_icu_patients_per_staffed_bed",
+        "overall_inpatient_bed_occupancy_ratio",
+        "icu_utilization_lag_1d",
+        "icu_utilization_lag_7d",
+        "icu_utilization_lag_14d"
+    ],
+    "categorical_features": [],
+    "target": "target_icu_utilization_7d_ahead"
+}

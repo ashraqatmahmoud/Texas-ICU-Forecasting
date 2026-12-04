@@ -1,0 +1,48 @@
+{
+    "project": "Texas Adult ICU Bed Utilization Forecasting",
+    "state": "TX",
+    "forecast_horizon_days": 7,
+    "target": "target_icu_utilization_7d_ahead",
+    "selected_model": "Random Forest",
+    "selection_method": "Training-only TimeSeriesSplit CV",
+    "number_of_cv_folds": 5,
+    "training_samples": 1087,
+    "test_samples": 274,
+    "split_date": "2023-07-15",
+    "input_features": [
+        "critical_staffing_shortage_today_yes",
+        "previous_day_admission_adult_covid_confirmed",
+        "staffed_icu_adult_patients_confirmed_covid",
+        "total_staffed_adult_icu_beds",
+        "inpatient_beds_used_covid",
+        "inpatient_beds_used",
+        "inpatient_beds",
+        "month",
+        "day_of_week",
+        "day_of_year",
+        "is_weekend",
+        "adult_covid_icu_patients_per_staffed_bed",
+        "overall_inpatient_bed_occupancy_ratio",
+        "icu_utilization_lag_1d",
+        "icu_utilization_lag_7d",
+        "icu_utilization_lag_14d"
+    ],
+    "best_parameters": {
+        "model__max_depth": 15,
+        "model__max_features": 1.0,
+        "model__min_samples_leaf": 4,
+        "model__min_samples_split": 6,
+        "model__n_estimators": 463
+    },
+    "final_cv_metrics": {
+        "MAE": 0.01997584721488104,
+        "MAE_Std": 0.014467212290523208,
+        "RMSE": 0.023580979040871218,
+        "R2": -0.03276119113464979
+    },
+    "final_test_metrics": {
+        "MAE": 0.011761753282056888,
+        "RMSE": 0.01656321563909501,
+        "R2": 0.32119284607705534
+    }
+}

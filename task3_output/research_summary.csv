@@ -1,0 +1,6 @@
+Model,How It Works,Why Selected,Strengths,Limitations
+Random Forest,Ensemble of decision trees using bagging.,Captures nonlinear relationships and interactions.,Robust and handles complex patterns.,May overfit and extrapolates poorly.
+LightGBM,Gradient boosting with leaf-wise tree growth.,Efficient for structured tabular data.,Fast training and captures complex patterns.,May overfit with excessive tree complexity.
+XGBoost,Regularized gradient boosting.,Provides powerful nonlinear prediction.,Flexible and controls model complexity.,Requires careful hyperparameter tuning.
+Ridge Regression,Linear regression with L2 regularization.,Provides a regularized linear baseline.,"Simple, interpretable and controls large coefficients.",May not capture complex nonlinear relationships.
+Extra Trees,Ensemble of randomized decision trees.,Provides another tree-based ensemble for comparison.,Captures nonlinear patterns and interactions.,May overfit and has limited extrapolation ability.

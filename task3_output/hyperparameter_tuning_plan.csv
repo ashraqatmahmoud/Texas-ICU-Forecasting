@@ -1,0 +1,19 @@
+Model,Parameter,Reason
+Random Forest,n_estimators,Controls the number of trees and ensemble stability.
+Random Forest,max_depth,Controls tree complexity and overfitting.
+Random Forest,min_samples_split,Controls when a node can be split.
+Random Forest,min_samples_leaf,Prevents overly specific leaf predictions.
+Random Forest,max_features,Controls the number of candidate features per split.
+LightGBM,n_estimators,Controls the number of boosting iterations.
+LightGBM,learning_rate,Controls the contribution of each boosting iteration.
+LightGBM,num_leaves,Controls tree complexity and model flexibility.
+LightGBM,max_depth,Limits the maximum tree depth.
+LightGBM,min_child_samples,Prevents leaves with too few observations.
+LightGBM,subsample / colsample_bytree,Introduces sampling to improve generalization.
+LightGBM,reg_lambda,Controls L2 regularization.
+XGBoost,n_estimators,Controls boosting iterations.
+XGBoost,learning_rate,Controls boosting step size.
+XGBoost,max_depth,Controls tree complexity.
+XGBoost,min_child_weight,Controls minimum child-node weight.
+XGBoost,subsample / colsample_bytree,Reduces overfitting through sampling.
+XGBoost,reg_lambda / gamma,Controls regularization and split complexity.
